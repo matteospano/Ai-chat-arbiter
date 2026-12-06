@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Council AI — Simple PWA</title>
+    <meta name="theme-color" content="#2563EB" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">Council AI</div>
+        <div class="topbar-actions">
+          <button id="toggle-models-btn" class="btn-secondary" type="button">Models</button>
+          <button id="switch-account-btn" class="btn-secondary" type="button">Account</button>
+          <button id="install-btn" class="btn-primary hidden" type="button">Install</button>
+        </div>
+      </header>
+
+      <section id="models-panel" class="panel hidden">
+        <div class="panel-header">
+          <span>Active AI Roster · Pick Leader & Context Flags</span>
+          <span id="account-credits" class="mono"></span>
+        </div>
+        <div id="models-list" class="models-list"></div>
+      </section>
+
+      <section id="account-panel" class="panel hidden">
+        <div class="panel-header">
+          <span>Switch or Sign In Account</span>
+          <button id="close-account-btn" class="btn-link" type="button">Close</button>
+        </div>
+        <div id="accounts-list" class="accounts-list"></div>
+        <form id="login-form" class="login-form">
+          <input id="login-email" type="email" placeholder="you@gmail.com" required />
+          <input id="login-label" type="text" placeholder="Label (Personal / Work)" />
+          <button class="btn-primary" type="submit">Add / Sign In</button>
+        </form>
+      </section>
+
+      <main id="chat-feed" class="chat-feed"></main>
+
+      <footer class="composer-wrap">
+        <form id="chat-form" class="composer">
+          <textarea id="prompt-input" rows="2" placeholder="Ask active AIs..."></textarea>
+          <button id="send-btn" class="btn-primary" type="submit">Send</button>
+        </form>
+        <div id="composer-meta" class="composer-meta mono"></div>
+      </footer>
+    </div>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

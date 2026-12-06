@@ -1,0 +1,25 @@
+{
+  "id": "/simple-pwa/",
+  "name": "Council AI Simple",
+  "short_name": "Council AI",
+  "description": "Lightweight 5-file PWA for coordinating multiple AI chats with leader synthesis, live previews, and per-model context flags.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#2563EB",
+  "background_color": "#F8FAFC",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
